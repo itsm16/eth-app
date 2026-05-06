@@ -1,3 +1,27 @@
+### demo
+```
+https://drive.google.com/file/d/1OlF3diQQRPRbNoRY4irY8bhwvntBshxi/view?usp=sharing
+```
+### client
+```
+https://eth-client.vercel.app/
+```
+
+### server
+```
+https://eth-server.vercel.app/
+```
+
+### individual
+```
+https://github.com/itsm16/eth-client
+```
+
+```
+https://github.com/itsm16/eth-server
+```
+
+
 # Frontend
 
 The frontend is built with React and focuses on a responsive, smooth user experience.
